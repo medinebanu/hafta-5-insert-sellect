@@ -1,0 +1,42 @@
+
+
+
+
+
+
+
+
+insert into musteri1(musteri_numarasi,musteri_adi) values (5,'banu')
+alter table musteri1
+alter column musteri_tel_num int
+
+insert into  musteri1(musteri_numarasi,musteri_adi) values (1,'banu2')
+
+insert into  musteri1(musteri_numarasi,musteri_adi) values (2,'batu')
+insert into  musteri1(musteri_numarasi,musteri_adi) values (3,'elif')
+insert into  musteri1(musteri_numarasi,musteri_adi) values (4,'zehra')
+
+
+select * from musteri1
+where(musteri_adi='batu')
+
+create table borc(
+borc_id int primary key,
+borc_miktari smallmoney,
+musteri_numarasi int);
+
+insert into borc(borc_id,musteri_numarasi,borc_miktari) values (1,5,300)
+insert into borc(borc_id,musteri_numarasi,borc_miktari) values (2,2,10) 
+insert into borc(borc_id,musteri_numarasi,borc_miktari) values (3,4,900) 
+insert into borc(borc_id,musteri_numarasi,borc_miktari) values (4,1,10000)
+
+update borc
+SET borc_miktari=1800
+WHERE borc_id =4
+
+select * from borc
+where borc_id =4  
+
+
+DELETE FROM  musteri1
+ WHERE (musteri_adi ='ELİF')
